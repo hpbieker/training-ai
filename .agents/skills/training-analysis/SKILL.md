@@ -294,7 +294,13 @@ work, give its duration, power and the on-bike cue. If finishing after the
 planned work, name the extra dose considered and why to skip it even on good
 legs. A binding time or recovery constraint needs only a brief explanation.
 
-For an interval set with uncertain repeatability, tell the rider where comparable attempts first diverged and what to do before starting the next effort. Use the response late in the preceding effort and during its recovery to explain when to continue, when to end the set, and what that means for an optional finish. Use the athlete’s reported reason when interpreting an omitted effort.
+For an interval set with uncertain repeatability, use comparable attempts and
+the rider’s reported reason for stopping to identify an early warning sign,
+when the history supports one. Say what to do if it returns, even partway
+through a repetition while the rider can still hold the target watts.
+When deciding whether to start the next repetition, use the response late in
+the current effort and during the usual recovery. Explain how ending the set
+affects any optional finish.
 
 Follow the
 [Final Answer Contract](references/daily-recommendations.md#final-answer-contract),
